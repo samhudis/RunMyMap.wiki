@@ -3,8 +3,11 @@
 Hosting on Heroku (3/26/2019)
 
 Auth (account creation, login, etc) (3/27/2019, 1 day)
+
 * Users can create account
+
 * Users can log in and log out
+
 * Only logged in users can submit a run
 
 Making running routes using map (3/28/2019, 2 days)
