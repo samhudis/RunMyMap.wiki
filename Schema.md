@@ -15,19 +15,27 @@
 * id
 * name
 * user_id
+* created_at
+* updated_at
 
 ## Comments
 * id
 * body
 * user_id
 * run_id
+* created_at
+* updated_at
 
 ## Friends
 *id
 *user_id
 *friend_id
+* created_at
+* updated_at
 
 ## Maps
 *id
 *run_id
 *...
+* created_at
+* updated_at
