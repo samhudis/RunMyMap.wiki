@@ -1,43 +1,43 @@
 # Database Schema
 
 ## Users
-* id
-* username
-* password_digest
-* session_token
-* created_at
-* updated_at
+* id, integer, not_null, primary_key
+* username, string, not_null, unique
+* password_digest, string, not_null
+* session_token, string, not_null, indexed, unique
+* created_at, datetime, not_null
+* updated_at, datetime, not_null
     
 * index on username, unique: true
 * index on session_token, unique: true
 
 ## Runs
-* id
-* name
-* user_id
-* created_at
-* updated_at
+* id, integer, not_null, primary_key
+* name, string, not_null
+* user_id, integer, not_null,foreign_key
+* created_at, datetime, not_null
+* updated_at, datetime, not_null
 
 ## Comments
-* id
-* body
-* user_id
-* run_id
-* created_at
-* updated_at
+* id, integer, not_null, primary_key
+* body, text, not_null
+* user_id, integer, not_null, foreign_key
+* run_id, integer, not_null, foreign_key
+* created_at, datetime, not_null
+* updated_at, datetime, not_null
 
 ## Friends
-* id
-* user_id
-* friend_id
-* created_at
-* updated_at
+* id, integer, not_null, primary_key
+* user_id, integer, not_null, foreign_key
+* friend_id, integer, not_null, foreign_key
+* created_at, datetime, not_null
+* updated_at, datetime, not_null
 
 ## Maps
-* id
-* run_id
+* id, integer, not_null, primary_key
+* run_id, integer, not_null, foreign_key
 * ...
-* created_at
-* updated_at
+* created_at, datetime, not_null
+* updated_at, datetime, not_null
 
 * index on run_id, unique: true
