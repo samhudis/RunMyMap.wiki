@@ -40,4 +40,4 @@
 * created_at
 * updated_at
 
-*index on run_id, unique: true
+* index on run_id, unique: true
