@@ -27,16 +27,16 @@
 * updated_at
 
 ## Friends
-*id
-*user_id
-*friend_id
+* id
+* user_id
+* friend_id
 * created_at
 * updated_at
 
 ## Maps
-*id
-*run_id
-*...
+* id
+* run_id
+* ...
 * created_at
 * updated_at
 
