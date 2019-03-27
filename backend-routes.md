@@ -28,18 +28,18 @@ runs
 
 comments
 
-   GET /api/users/:user/comments - returns all of a user's comments
-   GET /api/runs/:run/comments - returns all of a run's comments
-   POST /api/comments - posts a comment
-   PATCH /api/comments - edits a comment
-   DELETE /api/comments - deletes a comment
+    GET /api/users/:user/comments - returns all of a user's comments
+    GET /api/runs/:run/comments - returns all of a run's comments
+    POST /api/comments - posts a comment
+    PATCH /api/comments - edits a comment
+    DELETE /api/comments - deletes a comment
 
 friends
 
-   GET /api/friends/ - returns all friends
-   GET /api/friends/:id - returns a single friend
-   POST /api/friends - creates new friend request
-   PATCH /api/friends/:id - changes a friend (necessary for accepting a friend request)
-   DELETE /api/friends/:id - deletes friend
+    GET /api/friends/ - returns all friends
+    GET /api/friends/:id - returns a single friend
+    POST /api/friends - creates new friend request
+    PATCH /api/friends/:id - changes a friend (necessary for accepting a friend request)
+    DELETE /api/friends/:id - deletes friend
 
     
