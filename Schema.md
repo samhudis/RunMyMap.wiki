@@ -14,6 +14,7 @@
 ## Runs
 * id, integer, not_null, primary_key
 * name, string, not_null
+* route, polyline string, not_null
 * user_id, integer, not_null,foreign_key
 * created_at, datetime, not_null
 * updated_at, datetime, not_null
@@ -30,14 +31,6 @@
 * id, integer, not_null, primary_key
 * user_id, integer, not_null, foreign_key
 * friend_id, integer, not_null, foreign_key
+* status, string, not_null
 * created_at, datetime, not_null
 * updated_at, datetime, not_null
-
-## Maps
-* id, integer, not_null, primary_key
-* run_id, integer, not_null, foreign_key
-* ...
-* created_at, datetime, not_null
-* updated_at, datetime, not_null
-
-* index on run_id, unique: true
