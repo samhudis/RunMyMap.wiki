@@ -14,7 +14,7 @@
 + index on username, unique: true
 + index on session_token, unique: true
 
-## `chirps`
+## `runs`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -25,18 +25,24 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-## Comments
-* id, integer, not_null, primary_key
-* body, text, not_null
-* user_id, integer, not_null, foreign_key
-* run_id, integer, not_null, foreign_key
-* created_at, datetime, not_null
-* updated_at, datetime, not_null
 
-## Friends
-* id, integer, not_null, primary_key
-* user_id, integer, not_null, foreign_key
-* friend_id, integer, not_null, foreign_key
-* status, string, not_null
-* created_at, datetime, not_null
-* updated_at, datetime, not_null
+## `comments`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `body`            | string    | not null,                 |
+| `user_id`         | integer   | not null, foreign_key     |         
+| `run_id`          | integer   | not null, foreign_key     |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+
+## `friends`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `user_id`         | string    | not null, foreign_key     |
+| `friend_id`       | string    | not null, foreign_key     |     
+| `status`          | string    | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
