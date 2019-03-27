@@ -1,43 +1,41 @@
 # MVP List
 
-Hosting on Heroku (3/26/2019)
+### Hosting on Heroku (3/26/2019)
 
-Auth (account creation, login, etc) (3/27/2019, 1 day)
+### Auth (account creation, login, etc) (3/27/2019, 1 day)
 
-* Users can create account
++ Users can create account
 
-* Users can log in and log out
++ Users can log in and log out
 
-* Only logged in users can submit a run
-
-
-
-Making running routes using map (3/28/2019, 2 days)
-
-* Something involving GoogleMapsAPI
++ Only logged in users can submit a run
 
 
-Friending (4/1/2019, 2 days)
 
-* Users can send friend requests
-* Users can accept or reject friend requests
+### 1. Making running routes using map (3/28/2019, 2 days)
 
-
-Comments on runs (4/3/2019, 1 day)
-
-* Comments can be submitted on runs
-
-* Comments can be posted, edited, and deleted
++ Something involving GoogleMapsAPI
 
 
-Dashboard that tracks completed runs (4/4/2019, 1 day)
+### 2. Friending (4/1/2019, 2 days)
 
-* Users can view submitted runs
-
-* Users can view comments
-
-* Users have quick access to view submissions of friends
++ Users can send friend requests
++ Users can accept or reject friend requests
 
 
+### 3. Comments on runs (4/3/2019, 1 day)
+
++ Comments can be submitted on runs
+
++ Comments can be posted, edited, and deleted
+
+
+### 4. Dashboard that tracks completed runs (4/4/2019, 1 day)
+
++ Users can view submitted runs
+
++ Users can view comments
+
++ Users have quick access to view submissions of friends
 
 Production README (4/5/2019, 0.5 days)
