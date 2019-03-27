@@ -19,7 +19,8 @@ Making running routes using map (3/28/2019, 2 days)
 
 Friending (4/1/2019, 2 days)
 
-* Users can friend other users
+* Users can send friend requests
+* Users can accept or reject friend requests
 
 
 Comments on runs (4/3/2019, 1 day)
