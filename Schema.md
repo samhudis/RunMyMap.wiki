@@ -14,13 +14,16 @@
 + index on username, unique: true
 + index on session_token, unique: true
 
-## Runs
-* id, integer, not_null, primary_key
-* name, string, not_null
-* route, polyline string, not_null
-* user_id, integer, not_null,foreign_key
-* created_at, datetime, not_null
-* updated_at, datetime, not_null
+## `chirps`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `name`            | string    | not null, indexed         |
+| `route`           | polyline  | not null,                 |         
+| `user_id`         | integer   | not null, foreign_key     |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 ## Comments
 * id, integer, not_null, primary_key
