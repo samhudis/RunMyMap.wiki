@@ -1,15 +1,18 @@
 # Database Schema
 
-## Users
-* id, integer, not_null, primary_key
-* username, string, not_null, unique
-* password_digest, string, not_null
-* session_token, string, not_null, indexed, unique
-* created_at, datetime, not_null
-* updated_at, datetime, not_null
-    
-* index on username, unique: true
-* index on session_token, unique: true
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed         |
+| `email`           | string    | not null, indexed, unique |         
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on username, unique: true
++ index on session_token, unique: true
 
 ## Runs
 * id, integer, not_null, primary_key
