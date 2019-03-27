@@ -1,3 +1,6 @@
+# Sample State
+
+```js
 {
   entities: {
     runs: {
@@ -23,3 +26,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
