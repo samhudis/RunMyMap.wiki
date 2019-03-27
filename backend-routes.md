@@ -27,6 +27,7 @@ runs
     DELETE /api/runs/:id - deletes a run
 
 comments
+
    GET /api/users/:user/comments - returns all of a user's comments
    GET /api/runs/:run/comments - returns all of a run's comments
    POST /api/comments - posts a comment
@@ -34,6 +35,7 @@ comments
    DELETE /api/comments - deletes a comment
 
 friends
+
    GET /api/friends/ - returns all friends
    GET /api/friends/:id - returns a single friend
    POST /api/friends - creates new friend request
